@@ -1,0 +1,64 @@
+/* Shared design for all pages */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Dancing+Script:wght@600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  background: linear-gradient(135deg, #fff3e0, #fbe9e7);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container {
+  background: #fff;
+  padding: 3rem;
+  max-width: 750px;
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+  margin: 2rem;
+  position: relative;
+}
+
+h1 {
+  color: #e91e63;
+  margin-bottom: 1rem;
+}
+
+p {
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+.btn {
+  display: inline-block;
+  margin: 1.5rem 0.5rem 0;
+  padding: 0.7rem 1.4rem;
+  border-radius: 30px;
+  background: #e91e63;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #ad1457;
+}
+
+.signature {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.6rem;
+  margin-top: 2rem;
+  color: #d81b60;
+}
+
+.footer {
+  font-size: 0.8rem;
+  color: #777;
+  margin-top: 2rem;
+}
